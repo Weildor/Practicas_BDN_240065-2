@@ -21,6 +21,8 @@ Frase celebre: Ya merito
 
 Juego: Piedra, papel o tigera
 
+Voz interios: Si se puede ya casi se acaba el cuatro, ¡¡¡¡YA CASSIIIIII!!!!
+
 ###  Tabla de Prácticas de la Materia
 
 |No.| Nombre | Descripción | Potenciador | Estatus |
@@ -34,4 +36,5 @@ Juego: Piedra, papel o tigera
 
 - [Ver diagrama entidad-relación](https://weildor.github.io/Practicas_BDN_240065-2/practica04/modelo_eer_db_test_7b.html)
 - [Ver diccionario de datos](https://weildor.github.io/Practicas_BDN_240065-2/practica04/index.html)
+- [Explorar la línea de tiempo](https://weildor.github.io/Practicas_BDN_240065-2/Congreso/Linea%20de%20tiempo/)
 - [Consultar informe del diccionario](./practica04/informe_db_test_7b.md)
